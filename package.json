@@ -8,7 +8,7 @@
   "devDependencies": {
     "colors": "^1.4.0",
     "js-yaml": "^3.13.1",
-    "pre-commit": "^1.2.2",
+    "pre-commit": "^2.0.0",
     "simple-git": "^2.2.0"
   },
   "precommit.silent": true,
